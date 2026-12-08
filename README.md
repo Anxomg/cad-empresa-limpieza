@@ -23,7 +23,7 @@ src/Cad/
 └── Cliente, Contrato, Direccion, Empleado,
     Factura, Servicio, Trabajo, Trabajo_empleado   Clases del modelo
 sql/
-├── 01_crear_tablas.sql      Esquema (secuencias, tablas y restricciones)
+├── 01_crear_tablas.sql      Esquema: 8 tablas, secuencias, claves foráneas, índices y restricciones
 ├── 02_datos_prueba.sql      Datos de ejemplo y pruebas de errores
 └── 03_borrar_todo.sql       Reinicia la base de desarrollo (irreversible)
 ```
@@ -49,8 +49,8 @@ Proyecto en construcción. Hecho y pendiente:
 - [x] Excepción propia y traducción de errores de Oracle
 - [ ] Operaciones de Servicio, Trabajo y Trabajo_empleado
 - [ ] Consultas (`SELECT`)
-- [ ] Script SQL completo (ahora solo está la tabla `clientes`)
-- [ ] Revisión de las sentencias `UPDATE` y de la configuración de conexión
+- [x] Script SQL completo (clientes, direcciones, contratos, empleados, servicios, trabajos, trabajo_empleado y facturas)
+- [ ] Ajustar el código Java al esquema (nombres de tabla y columna, tipos, enums) y revisar la configuración de conexión
 - [ ] Migración a Hibernate (segunda versión)
 
 ## Hoja de ruta
