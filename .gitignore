@@ -1,0 +1,24 @@
+# Compilados
+bin/
+*.class
+
+# Configuración de Eclipse (contiene rutas absolutas de tu PC)
+.classpath
+.project
+.settings/
+
+# Driver propietario de Oracle (no se redistribuye; descargar de oracle.com)
+Librearia/
+Libreria/
+*.jar
+
+# Credenciales / configuración local
+*.properties
+.env
+
+# Sistema operativo / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
