@@ -4,7 +4,7 @@ public class Trabajo_empleado {
 	
 	private Trabajo trabajo; //TrabajoID
 	private Empleado empleado; //EmpleadoID
-	private Integer horas;
+	private Integer horas; //Horas de trabajo
 	public Trabajo_empleado(Trabajo trabajo, Empleado empleado, Integer horas) {
 		super();
 		this.trabajo = trabajo;

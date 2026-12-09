@@ -16,7 +16,7 @@ clientes, contratos, direcciones, empleados, trabajos y facturas.
 
 ```
 src/Cad/
-├── Cad.java                 Operaciones de acceso a datos (insertar, borrar, actualizar)
+├── Cad.java                 Operaciones de acceso a datos (insertar, borrar, actualizar, seleccionar)
 ├── ConectarBD.java          Conexión a la base de datos
 ├── ExcepcionLimpieza.java   Excepción propia: código, consulta, mensaje de BD y mensaje para el usuario
 ├── GestorErrores.java       Traduce códigos de error ORA a mensajes comprensibles
@@ -45,12 +45,12 @@ sql/
 Proyecto en construcción. Hecho y pendiente:
 
 - [x] Clases del modelo
-- [x] Insertar, borrar y actualizar de Cliente, Contrato, Dirección, Empleado y Factura
+- [x] Insertar, borrar y actualizar de las 8 entidades (escrito; en revisión contra el esquema)
+- [x] Consultas (`SELECT`) de las 8 entidades (escrito; en revisión)
 - [x] Excepción propia y traducción de errores de Oracle
-- [ ] Operaciones de Servicio, Trabajo y Trabajo_empleado
-- [ ] Consultas (`SELECT`)
 - [x] Script SQL completo (clientes, direcciones, contratos, empleados, servicios, trabajos, trabajo_empleado y facturas)
 - [ ] Ajustar el código Java al esquema (nombres de tabla y columna, tipos, enums) y revisar la configuración de conexión
+- [ ] Probar las operaciones contra Oracle (todavía no se ha ejecutado ninguna)
 - [ ] Migración a Hibernate (segunda versión)
 
 ## Hoja de ruta

@@ -8,12 +8,14 @@ public class Factura {
 	private Cliente cliente; //cliente
 	private Date fecha;
 	private Integer total;
-	private Pagada pagada;
-	public enum Pagada{
-		pagada,
-		sinPagar
+	private Boolean pagada;
+
+	
+	
+	public Factura() {
+		super();
 	}
-	public Factura(Integer id, Cliente cliente, Date fecha, Integer total, Pagada pagada) {
+	public Factura(Integer id, Cliente cliente, Date fecha, Integer total, Boolean pagada) {
 		super();
 		this.id = id;
 		this.cliente = cliente;
@@ -49,10 +51,11 @@ public class Factura {
 	public void setTotal(Integer total) {
 		this.total = total;
 	}
-	public Pagada getPagada() {
+	
+	public Boolean getPagada() {
 		return pagada;
 	}
-	public void setPagada(Pagada pagada) {
+	public void setPagada(Boolean pagada) {
 		this.pagada = pagada;
 	}
 	@Override

@@ -7,7 +7,7 @@ public class Trabajo {
 	private Integer id;
 	private Direccion direccion; //DireccionID
 	private Servicio servicio; //ServicioID
-	private Date fecha;
+
 	private Date fechaInicio;
 	private Date fechaFin;
 	private Estado estado;
@@ -18,13 +18,12 @@ public class Trabajo {
 	}
 	private String observaciones;
 	
-	public Trabajo(Integer id, Direccion direccion, Servicio servicio, Date fecha, Date fechaInicio, Date fechaFin,
+	public Trabajo(Integer id, Direccion direccion, Servicio servicio, Date fechaInicio, Date fechaFin,
 			Estado estado, String observaciones) {
 		super();
 		this.id = id;
 		this.direccion = direccion;
 		this.servicio = servicio;
-		this.fecha = fecha;
 		this.fechaInicio = fechaInicio;
 		this.fechaFin = fechaFin;
 		this.estado = estado;
@@ -55,12 +54,7 @@ public class Trabajo {
 	public void setServicio(Servicio servicio) {
 		this.servicio = servicio;
 	}
-	public Date getFecha() {
-		return fecha;
-	}
-	public void setFecha(Date fecha) {
-		this.fecha = fecha;
-	}
+
 	public Date getFechaInicio() {
 		return fechaInicio;
 	}
@@ -87,10 +81,11 @@ public class Trabajo {
 	}
 	@Override
 	public String toString() {
-		return "Trabajo [id=" + id + ", direccion=" + direccion + ", servicio=" + servicio + ", fecha=" + fecha
-				+ ", fechaInicio=" + fechaInicio + ", fechaFin=" + fechaFin + ", estado=" + estado + ", observaciones="
-				+ observaciones + "]";
+		return "Trabajo [id=" + id + ", direccion=" + direccion + ", servicio=" + servicio + ", fechaInicio="
+				+ fechaInicio + ", fechaFin=" + fechaFin + ", estado=" + estado + ", observaciones=" + observaciones
+				+ "]";
 	}
+	
 	
 	
 	
